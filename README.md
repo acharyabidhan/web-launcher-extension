@@ -7,7 +7,7 @@ Download or clone this repository.
 git clone https://github.com/acharyabidhan/web-launcher-extension.git
 ```
 
-## Usage
+## Installation
 
 Open browser (Edge, Chrome, Brave or any browsers that support loading extensions)
 
@@ -18,6 +18,12 @@ Open browser (Edge, Chrome, Brave or any browsers that support loading extension
 - Done
 
 ![Output](output.png)
+
+## Usage
+
+- Import bookmarks from other browser's (tested with Edge export only) *.html* file
+- Right click on the icon to delete.
+- Other buttons are *self-descriptive*.
 
 ## Contributing
 
