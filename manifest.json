@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "My Web Launcher",
+  "version": "1.0",
+  "description": "Custom New Tab Launcher with Dynamic Background by Bidhan Acharya",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": [
+    "storage",
+    "favicon"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}
